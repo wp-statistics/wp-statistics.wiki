@@ -121,10 +121,3 @@ class ExampleClass
 ## Conclusion
 
 The `ObjectCacheTrait` is a powerful tool for managing caching in your PHP applications. By using this trait, you can significantly improve performance by reducing redundant operations and optimizing data retrieval.
-
----
-
-### Related Links
-
-- [WP Statistics Wiki Home](https://github.com/wp-statistics/wp-statistics/wiki/Home)
-```
