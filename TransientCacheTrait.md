@@ -1,6 +1,6 @@
-# Cacheable Trait
+# TransientCacheTrait Trait
 
-The `Cacheable` trait is designed to simplify the process of caching query results in the WP Statistics plugin. It provides methods to generate cache keys, retrieve cached results, and set cached results using WordPress transients.
+The `TransientCacheTrait` trait is designed to simplify the process of caching query results in the WP Statistics plugin. It provides methods to generate cache keys, retrieve cached results, and set cached results using WordPress transients.
 
 ## Features
 
@@ -61,7 +61,7 @@ $this->setCachedResult('SELECT * FROM wp_posts', $result);
 
 ## How to Use
 
-To use the `Cacheable` trait in your class, follow these steps:
+To use the `TransientCacheTrait` trait in your class, follow these steps:
 
 ### 1. Include the Trait
 
@@ -72,11 +72,11 @@ Ensure the trait is available in your project and include it in your class:
 
 namespace YourNamespace;
 
-use WP_Statistics\Traits\Cacheable;
+use WP_Statistics\Traits\TransientCacheTrait;
 
 class YourClass
 {
-    use Cacheable;
+    use TransientCacheTrait;
 
     public function getData()
     {
@@ -119,4 +119,4 @@ Utilize the provided methods to handle caching automatically. This reduces the n
 
 ## Conclusion
 
-The `Cacheable` trait is a powerful tool for managing caching in your PHP applications, especially within the WordPress environment. By using this trait, you can optimize your application's performance by reducing redundant operations and leveraging cached data effectively.
+The `TransientCacheTrait` trait is a powerful tool for managing caching in your PHP applications, especially within the WordPress environment. By using this trait, you can optimize your application's performance by reducing redundant operations and leveraging cached data effectively.
