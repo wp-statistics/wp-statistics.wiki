@@ -1,5 +1,3 @@
-# TransientCacheTrait Trait
-
 The `TransientCacheTrait` trait is designed to simplify the process of caching query results in the WP Statistics plugin. It provides methods to generate cache keys, retrieve cached results, and set cached results using WordPress transients.
 
 ## Features
