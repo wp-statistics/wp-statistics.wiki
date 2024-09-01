@@ -1,5 +1,3 @@
-# ObjectCacheTrait
-
 The `ObjectCacheTrait` is a PHP trait included in the WP-Statistics plugin to manage caching operations efficiently. It provides a standardized way to cache data, reducing redundant database queries and improving overall performance.
 
 ## Features
