@@ -4,8 +4,17 @@ Welcome to the WP Statistics development guide! This page provides an overview o
 
 ## Developer Resources
 
+### Traits:
 - [ObjectCacheTrait](https://github.com/wp-statistics/wp-statistics/wiki/ObjectCacheTrait)
 - [TransientCacheTrait](https://github.com/wp-statistics/wp-statistics/wiki/TransientCacheTrait)
+
+### Classes:
+- [Request](https://github.com/wp-statistics/wp-statistics/wiki/Class:-Request)
+
+### Components:
+- [Assets](https://github.com/wp-statistics/wp-statistics/wiki/Component:-Assets)
+- [Singleton](https://github.com/wp-statistics/wp-statistics/wiki/Component:-Singleton)
+- [View](https://github.com/wp-statistics/wp-statistics/wiki/Component:-View)
 
 ## Architecture Overview
 
