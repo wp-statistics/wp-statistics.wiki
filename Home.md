@@ -5,7 +5,7 @@ Welcome to the WP Statistics development guide! This page provides an overview o
 ## Developer Resources
 
 - [ObjectCacheTrait](https://github.com/wp-statistics/wp-statistics/wiki/ObjectCacheTrait)
-- [Cacheable](https://github.com/wp-statistics/wp-statistics/wiki/TransientCacheTrait)
+- [TransientCacheTrait](https://github.com/wp-statistics/wp-statistics/wiki/TransientCacheTrait)
 
 ## Architecture Overview
 
