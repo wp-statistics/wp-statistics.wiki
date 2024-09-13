@@ -1,26 +1,119 @@
-For development purposes, include the following commands to require Mozart globally, install dependencies with Composer and NPM, and run Gulp tasks:
+# Getting Started with WP Statistics Development
 
-### Composer
+Welcome to the WP Statistics development guide! This document will help you set up your development environment, install dependencies, build assets, and run unit tests for the WP Statistics WordPress plugin.
+
+## Prerequisites
+
+Before you begin, ensure you have the following installed on your system:
+
+- **PHP** (version 7.4 or higher)
+- **Composer**
+- **Node.js** and **NPM**
+- **Git**
+
+## Installation Steps
+
+### 1. Clone the Repository
+
+First, clone the WP Statistics repository and navigate into it:
+
+```bash
+git clone https://github.com/wp-statistics/wp-statistics.git
+cd wp-statistics
+```
+
+### 2. Install PHP Dependencies with Composer
+
+The plugin uses Composer for managing PHP dependencies, which are located in the `src/Dependencies` folder. If you plan to add new packages or update existing ones, you'll need to install [Mozart](https://github.com/coenjacobs/mozart) globally. Mozart helps prevent namespace conflicts by wrapping dependencies.
+
+#### Install Mozart Globally
+
 ```bash
 composer global require coenjacobs/mozart
+```
+
+Ensure that Composer's global `vendor/bin` directory is in your system's `PATH` to use the `mozart` command from any location.
+
+#### Install Composer Dependencies
+
+Run the following command to install PHP dependencies:
+
+```bash
 composer install
 ```
 
-### NPM
+### 3. Install Gulp CLI Globally
+
+If you haven't installed Gulp CLI globally, run:
+
+```bash
+npm install --global gulp-cli
+```
+
+### 4. Install JavaScript Dependencies with NPM
+
+The plugin's front-end assets are managed with NPM and built using Gulp.
+
+#### Install NPM Packages
+
 ```bash
 npm install
 ```
 
-### Gulp
+This command installs all Node.js dependencies specified in `package.json`.
+
+### 5. Build Assets with Gulp
+
+After installing NPM packages, build the assets:
+
 ```bash
 gulp
 ```
 
-By adding these commands to your development setup, you ensure that Mozart is available globally, all necessary dependencies are installed, and Gulp tasks are executed to manage assets efficiently.
+This command runs the default Gulp tasks, compiling, concatenating, and minifying JavaScript and CSS files.
 
-### Batch Insert Using Bash Script
+## Running Unit Tests
 
-You can use a bash script to insert multiple records with random data. Place the script in the `tools` directory:
+Unit tests are essential for maintaining code quality. WP Statistics uses PHPUnit for testing.
 
-```sh
-bash bin/dummy.sh {quantity}
+### 1. Install PHPUnit and Polyfills
+
+Install PHPUnit and the Yoast PHPUnit Polyfills globally via Composer:
+
+```bash
+composer global require phpunit/phpunit --dev
+composer global require yoast/phpunit-polyfills:"^3.0" --dev
+```
+
+Ensure that the Composer global `vendor/bin` directory is in your `PATH`.
+
+### 2. Run the Unit Tests
+
+You can run the unit tests using Composer:
+
+```bash
+composer test
+```
+
+Or run PHPUnit directly:
+
+```bash
+phpunit
+```
+
+If `phpunit` isn't recognized, specify the full path:
+
+```bash
+~/.composer/vendor/bin/phpunit
+```
+
+## Additional Resources
+
+- [Mozart Documentation](https://github.com/coenjacobs/mozart)
+- [PHPUnit Documentation](https://phpunit.de/documentation.html)
+- [Yoast PHPUnit Polyfills](https://github.com/Yoast/PHPUnit-Polyfills)
+- [Gulp Documentation](https://gulpjs.com/docs/en/getting-started/quick-start)
+
+---
+
+By following this guide, you should have a fully functional development environment for WP Statistics. Happy coding!
