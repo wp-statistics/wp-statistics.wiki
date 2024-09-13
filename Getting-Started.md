@@ -113,7 +113,3 @@ If `phpunit` isn't recognized, specify the full path:
 - [PHPUnit Documentation](https://phpunit.de/documentation.html)
 - [Yoast PHPUnit Polyfills](https://github.com/Yoast/PHPUnit-Polyfills)
 - [Gulp Documentation](https://gulpjs.com/docs/en/getting-started/quick-start)
-
----
-
-By following this guide, you should have a fully functional development environment for WP Statistics. Happy coding!
