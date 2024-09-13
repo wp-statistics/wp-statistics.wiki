@@ -1,20 +1,44 @@
 # WP Statistics Development Guide
 
-Welcome to the WP Statistics development guide! This page provides an overview of the codebase, including key classes, methods, and architectural decisions. It is designed to help developers understand the structure of the WP Statistics plugin and contribute effectively.
+Welcome to the WP Statistics development guide! This page provides an overview of the codebase, including key classes, methods, architectural decisions, and resources to help you understand the structure of the WP Statistics plugin and contribute effectively.
+
+## Getting Started
+
+Before diving into development, set up your development environment by following our comprehensive guide:
+
+- **[Getting Started with WP Statistics Development](https://github.com/wp-statistics/wp-statistics/wiki/Getting-Started)**
+
+This guide covers:
+
+- Cloning the repository
+- Installing PHP and JavaScript dependencies
+- Building assets with Gulp
+- Running unit tests with PHPUnit
 
 ## Developer Resources
 
-### Traits:
+### Traits
 - [ObjectCacheTrait](https://github.com/wp-statistics/wp-statistics/wiki/ObjectCacheTrait)
 - [TransientCacheTrait](https://github.com/wp-statistics/wp-statistics/wiki/TransientCacheTrait)
 
-### Classes:
+### Classes
 - [Request](https://github.com/wp-statistics/wp-statistics/wiki/Class:-Request)
 
-### Components:
+### Components
 - [Assets](https://github.com/wp-statistics/wp-statistics/wiki/Component:-Assets)
 - [Singleton](https://github.com/wp-statistics/wp-statistics/wiki/Component:-Singleton)
 - [View](https://github.com/wp-statistics/wp-statistics/wiki/Component:-View)
+
+## WP-CLI Commands
+
+Enhance your development workflow using WP-CLI commands tailored for WP Statistics:
+
+- **[WP-CLI Commands for WP Statistics](https://github.com/wp-statistics/wp-statistics/wiki/WP%E2%80%90CLI-Commands)**
+
+This document explains how to:
+
+- Use bash scripts to insert dummy data
+- Run WP-CLI commands for testing and development purposes
 
 ## Architecture Overview
 
@@ -35,8 +59,19 @@ For a complete list of guidelines, visit our [Contributing Guide](https://github
 
 ## Contributing
 
-We welcome contributions to the WP Statistics project! To get started, please read our [Contributing Guide](https://github.com/wp-statistics/wp-statistics/blob/main/CONTRIBUTING.md).
+We welcome contributions to the WP Statistics project! To get started:
+
+1. **Read the Contributing Guide**: Familiarize yourself with our development processes and standards.
+2. **Fork the Repository**: Create your own fork to work on new features or bug fixes.
+3. **Create a New Branch**: Use descriptive branch names like `feat-your-feature-name`.
+4. **Submit a Pull Request**: Once your changes are ready, submit a pull request for review.
 
 For more information on how to get involved, visit our [GitHub Issues](https://github.com/wp-statistics/wp-statistics/issues) page.
 
-Thank you for your interest in WP Statistics! Your contributions and feedback are invaluable to the project.
+## Additional Resources
+
+- [Mozart Documentation](https://github.com/coenjacobs/mozart)
+- [PHPUnit Documentation](https://phpunit.de/documentation.html)
+- [Yoast PHPUnit Polyfills](https://github.com/Yoast/PHPUnit-Polyfills)
+- [Gulp Documentation](https://gulpjs.com/docs/en/getting-started/quick-start)
+- [WP-CLI Documentation](https://wp-cli.org/)
