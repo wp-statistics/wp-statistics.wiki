@@ -67,11 +67,3 @@ We welcome contributions to the WP Statistics project! To get started:
 4. **Submit a Pull Request**: Once your changes are ready, submit a pull request for review.
 
 For more information on how to get involved, visit our [GitHub Issues](https://github.com/wp-statistics/wp-statistics/issues) page.
-
-## Additional Resources
-
-- [Mozart Documentation](https://github.com/coenjacobs/mozart)
-- [PHPUnit Documentation](https://phpunit.de/documentation.html)
-- [Yoast PHPUnit Polyfills](https://github.com/Yoast/PHPUnit-Polyfills)
-- [Gulp Documentation](https://gulpjs.com/docs/en/getting-started/quick-start)
-- [WP-CLI Documentation](https://wp-cli.org/)
