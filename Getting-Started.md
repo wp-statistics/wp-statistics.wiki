@@ -34,14 +34,6 @@ composer global require coenjacobs/mozart
 
 Ensure that Composer's global `vendor/bin` directory is in your system's `PATH` to use the `mozart` command from any location.
 
-#### Install Composer Dependencies
-
-Run the following command to install PHP dependencies:
-
-```bash
-composer install
-```
-
 ### 3. Install Gulp CLI Globally
 
 If you haven't installed Gulp CLI globally, run:
