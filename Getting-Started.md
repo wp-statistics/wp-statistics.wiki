@@ -88,8 +88,15 @@ composer global require yoast/phpunit-polyfills:"^3.0" --dev
 Ensure that the Composer global `vendor/bin` directory is in your `PATH`.
 
 ### 2. Initialize The Testing Environment
-Run the install script (you will need to have wget installed).
+Before running the install script, ensure that both `svn`/`subversion` and `wget` are installed on your system. The script for setting up the WordPress test environment is located in `bin/install-wp-tests.sh`.
 
+The script is used to download WordPress, create a test database, and set up the testing environment. The usage format is as follows:
+
+```bash
+bin/install-wp-tests.sh <db-name> <db-user> <db-pass> [db-host] [wp-version] [skip-database-creation]
+```
+
+Example:
 ```bash
 bash bin/install-wp-tests.sh wordpress_test root '' localhost latest
 ```
