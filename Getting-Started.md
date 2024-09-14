@@ -109,16 +109,13 @@ You can run the unit tests using Composer:
 composer test
 ```
 
-Or run PHPUnit directly:
-
-```bash
-phpunit
-```
-
-If `phpunit` isn't recognized, specify the full path:
+If `phpunit` isn't recognized, specify the full path, try bellows:
 
 ```bash
 ~/.composer/vendor/bin/phpunit
+
+/root/.config/composer/vendor/bin/phpunit
+
 ```
 
 ## Additional Resources
