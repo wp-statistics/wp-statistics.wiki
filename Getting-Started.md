@@ -87,7 +87,14 @@ composer global require yoast/phpunit-polyfills:"^3.0" --dev
 
 Ensure that the Composer global `vendor/bin` directory is in your `PATH`.
 
-### 2. Run the Unit Tests
+### 2. Initialize The Testing Environment
+Run the install script (you will need to have wget installed).
+
+```bash
+bash bin/install-wp-tests.sh wordpress_test root '' localhost latest
+```
+
+### 3. Run the Unit Tests
 
 You can run the unit tests using Composer:
 
