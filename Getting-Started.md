@@ -106,14 +106,19 @@ bash bin/install-wp-tests.sh wordpress_test root '' localhost latest
 You can run the unit tests using Composer:
 
 ```bash
-composer test
+phpunit
+```
+You can add the flag `--testdox` to print the result in TestDox format.
+
+```
+phpunit --testdox
 ```
 
 If `phpunit` isn't recognized, specify the full path, try bellows:
 
 ```bash
+composer test
 ~/.composer/vendor/bin/phpunit
-
 /root/.config/composer/vendor/bin/phpunit
 
 ```
