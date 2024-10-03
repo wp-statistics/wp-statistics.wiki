@@ -73,7 +73,7 @@ Unit tests are essential for maintaining code quality. WP Statistics uses PHPUni
 Install PHPUnit and the Yoast PHPUnit Polyfills globally via Composer:
 
 ```bash
-composer global require phpunit/phpunit --dev
+composer global require phpunit/phpunit:"^9.6" --dev
 composer global require yoast/phpunit-polyfills:"^3.0" --dev
 ```
 
