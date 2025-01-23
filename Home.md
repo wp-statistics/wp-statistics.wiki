@@ -55,7 +55,7 @@ The WP Statistics plugin is designed with a modular architecture to handle vario
 2. **Error Handling**: Ensure proper error handling using try-catch blocks.
 3. **Testing**: Write unit tests for new features and critical components.
 
-For a complete list of guidelines, visit our [Contributing Guide](https://github.com/wp-statistics/wp-statistics/blob/main/CONTRIBUTING.md).
+For a complete list of guidelines, visit our [Contributing Guide](https://github.com/wp-statistics/wp-statistics/blob/master/CONTRIBUTING.md).
 
 ## Contributing
 
