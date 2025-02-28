@@ -29,6 +29,9 @@ This guide covers:
 - [Singleton](https://github.com/wp-statistics/wp-statistics/wiki/Component:-Singleton)
 - [View](https://github.com/wp-statistics/wp-statistics/wiki/Component:-View)
 
+### Front-End Development and CSS Guide
+- [CSS Classes for Conditional Visibility](https://github.com/wp-statistics/wp-statistics/wiki/CSS-Classes-for-Conditional-Visibility)
+
 ## WP-CLI Commands
 
 Enhance your development workflow using WP-CLI commands tailored for WP Statistics:
