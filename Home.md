@@ -23,6 +23,8 @@ This guide covers:
 
 ### Classes
 - [Request](https://github.com/wp-statistics/wp-statistics/wiki/Class:-Request)
+- [TableHandler](https://github.com/wp-statistics/wp-statistics/wiki/TableHandler)
+- [TransactionHandler](https://github.com/wp-statistics/wp-statistics/wiki/TransactionHandler)
 
 ### Components
 - [Assets](https://github.com/wp-statistics/wp-statistics/wiki/Component:-Assets)
