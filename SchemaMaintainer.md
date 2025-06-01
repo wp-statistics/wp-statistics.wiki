@@ -107,7 +107,7 @@ $results = SchemaMaintainer::repair();
 ]
 ```
 
-### ⚠️ Partial (some issues fixed, some failed)
+#### ⚠️ Partial (some issues fixed, some failed)
 
 ```php
 [
