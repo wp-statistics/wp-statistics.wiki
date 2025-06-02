@@ -1,6 +1,6 @@
 The `TableHandler` class manages the creation, alteration, and deletion of database tables using a structured schema-based approach.
 
-## 📌 Create a Single Table
+## Create a Single Table
 
 ```php
 use WP_Statistics\Service\Database\Managers\TableHandler;
@@ -18,7 +18,7 @@ TableHandler::createTable('sample', [
 ]);
 ```
 
-## 🔧 Alter an Existing Table
+## Alter an Existing Table
 
 **Add a Column**
 
@@ -49,7 +49,7 @@ TableHandler::alterTable('sample', 'drop', [
 ]);
 ```
 
-## 🗑️ Drop a Single Table
+## Drop a Single Table
 
 ```php
 use WP_Statistics\Service\Database\Managers\TableHandler;
@@ -58,7 +58,7 @@ use WP_Statistics\Service\Database\Managers\TableHandler;
 TableHandler::dropTable('sample');
 ```
 
-## 💡 Notes
+## Notes
 
 - **Table Prefixes:** You do not need to manually prefix table names with `wp_` or `wp_statistics_`. Just pass the raw table identifier (e.g., `'sample'`), and the system will handle prefixing automatically.
 
@@ -78,5 +78,5 @@ TableHandler::dropTable('sample');
 - **Transaction-Safe:** All operations (`create`, `alter`, `drop`) are wrapped in transactions. If something fails, changes are rolled back to keep the database consistent.
 - **Safe Execution:** Every method includes validation and exception handling. Errors throw a `RuntimeException` with detailed messages for easier debugging.
 
-## 🔗 See Also
+## See Also
 - [Class: TransactionHandler](https://github.com/wp-statistics/wp-statistics/wiki/Class:-TransactionHandler)
