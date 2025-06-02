@@ -2,7 +2,7 @@ The `TransactionHandler` class manages MySQL transactions using WordPress's `$wp
 
 It ensures that operations either complete fully or roll back entirely on failure, maintaining database consistency during critical operations like schema changes or data migrations.
 
-## 🔨 Constructor
+## Constructor
 
 ```php
 use WP_Statistics\Service\Database\Managers\TransactionHandler;
@@ -12,28 +12,28 @@ global $wpdb;
 $transactionHandler = new TransactionHandler($wpdb);
 ```
 
-## ▶️ Begin Transaction
+## Begin Transaction
 
 ```php
 // Start a new transaction.
 $transactionHandler->beginTransaction();
 ```
 
-## ✅ Commit Transaction
+## Commit Transaction
 
 ```php
 // Commit the current transaction.
 $transactionHandler->commitTransaction();
 ```
 
-## ❌ Rollback Transaction
+## Rollback Transaction
 
 ```php
 // Rollback all operations since the last beginTransaction().
 $transactionHandler->rollbackTransaction();
 ```
 
-## 🔐 Execute a Safe Operation in Transaction
+## Execute a Safe Operation in Transaction
 
 ```php
 use WP_Statistics\Service\Database\Managers\TransactionHandler;
@@ -57,7 +57,7 @@ $transactionHandler->executeInTransaction(function () use ($wpdb) {
 });
 ```
 
-## 🧪 Manual Transaction Control Example
+## Manual Transaction Control Example
 
 ```php
 use WP_Statistics\Service\Database\Managers\TransactionHandler;
@@ -94,7 +94,7 @@ try {
 }
 ```
 
-## 💡 Notes
+## Notes
 
 - **Transaction State:** Internal transaction state is tracked and resets after each `commit` or `rollback`.
 - **Autocommit Handling:** The class ensures autocommit mode is properly set before and after transactions, providing safe and predictable behavior.
