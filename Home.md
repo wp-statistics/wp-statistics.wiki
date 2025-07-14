@@ -26,6 +26,7 @@ This guide covers:
 - [TableHandler](https://github.com/wp-statistics/wp-statistics/wiki/TableHandler)
 - [TransactionHandler](https://github.com/wp-statistics/wp-statistics/wiki/TransactionHandler)
 - [SchemaMaintainer](https://github.com/wp-statistics/wp-statistics/wiki/SchemaMaintainer)
+- [QueueMigration](https://github.com/wp-statistics/wp-statistics/wiki/QueueMigration)
 
 ### Components
 - [Assets](https://github.com/wp-statistics/wp-statistics/wiki/Component:-Assets)
