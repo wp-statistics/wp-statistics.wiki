@@ -1,11 +1,11 @@
-QueueMigration is a FIFO queue that applies small database updates one after another. Steps run in job-index order and only start when an authorised user triggers them.
+QueueMigration is a FIFO-style queue that applies small, ordered database-update steps. Each step is tagged with a job-index string, and nothing runs until an authorised user triggers the queue.
 
 ## Add a migration step identifier
 
 ```php
 protected $migrationSteps = [
     // job index (identifier) => method name
-    'v510_update_settings'    => 'updateSettings510',
+    'v510_update_settings' => 'updateSettings510',
 ];
 ```
 
