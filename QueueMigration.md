@@ -1,4 +1,4 @@
-A FIFO queue that applies database changes in small, bite‑sized migrations. Each step runs in order based on a job index, and execution happens only when triggered by a user with the required permission.
+QueueMigration is a FIFO queue that applies small database updates one after another. Steps run in job-index order and only start when an authorised user triggers them.
 
 ## Add a migration step identifier
 
