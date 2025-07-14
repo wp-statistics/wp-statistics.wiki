@@ -10,7 +10,7 @@ Schema Migrations handle structural changes to the database. They are executed d
 
 ## 3. Queue Migrations
 
-Queue Migrations apply small, ordered database updates through a background queue system. Each update step is identified by a unique job index and runs sequentially. The queue only runs when triggered by a user with the appropriate permission, ensuring that updates are controlled and predictable.
+Queue Migrations apply small, ordered database updates through a queue(FIFO) system. Each update step is identified by a unique job index and runs sequentially. The queue only runs when triggered by a user with the appropriate permission, ensuring that updates are controlled and predictable.
 
 ### How to add a migration step
 
