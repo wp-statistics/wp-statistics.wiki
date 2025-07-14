@@ -6,7 +6,7 @@ AJAX Migrations are designed for large-scale data migrations that must be trigge
 
 ## 2. Schema Migrations
 
-Schema Migrations handle structural changes to the database. They are executed during plugin activation or update and ensure that the database schema remains compatible with the current plugin version. These migrations apply version-controlled changes such as adding or modifying tables, columns, or indexes.
+Schema Migrations handle structural changes to the database. They are executed during plugin update and ensure that the database schema remains compatible with the current plugin version. These migrations apply version-controlled changes such as adding or modifying tables, columns, or indexes.
 
 ## 3. Queue Migrations
 
