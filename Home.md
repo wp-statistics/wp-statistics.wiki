@@ -25,8 +25,10 @@ This guide covers:
 - [Request](https://github.com/wp-statistics/wp-statistics/wiki/Class:-Request)
 - [TableHandler](https://github.com/wp-statistics/wp-statistics/wiki/TableHandler)
 - [TransactionHandler](https://github.com/wp-statistics/wp-statistics/wiki/TransactionHandler)
+
+### Database Manager
 - [SchemaMaintainer](https://github.com/wp-statistics/wp-statistics/wiki/SchemaMaintainer)
-- [QueueMigration](https://github.com/wp-statistics/wp-statistics/wiki/QueueMigration)
+- [Migration Manager](https://github.com/wp-statistics/wp-statistics/wiki/Migration-Manager)
 
 ### Components
 - [Assets](https://github.com/wp-statistics/wp-statistics/wiki/Component:-Assets)
