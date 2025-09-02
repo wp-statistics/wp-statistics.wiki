@@ -22,7 +22,7 @@ The `WP_Statistics\CLI\CLI` class provides command-line interface commands for i
 
 ### Commands
 
-#### `summary` (alias: `overview`)
+#### `wp statistics summary` (alias: `overview`)
 
 Displays a summary of site statistics.
 
@@ -35,7 +35,7 @@ Shows the number of users currently online and visitors/hits summary over variou
 
 ---
 
-#### `online`
+#### `wp statistics online`
 
 Displays a list of users currently online.
 
@@ -49,7 +49,7 @@ Shows online users with details such as IP address, browser, session duration, r
 
 ---
 
-#### `visitors` (alias: `visitor`)
+#### `wp statistics visitors` (alias: `visitor`)
 
 Displays a list of recent visitors.
 
@@ -63,7 +63,7 @@ Lists visitors including their IP address, last view, browser, referrer, operati
 
 ---
 
-#### `create_tables`
+#### `wp statistics create_tables`
 
 Creates all WP Statistics database tables if they do not already exist.
 
@@ -72,7 +72,7 @@ Useful for setting up a fresh installation or ensuring that all required tables 
 
 ---
 
-#### `record`
+#### `wp statistics record`
 
 Records a hit (visit) for a specific URL, user, or request.
 
