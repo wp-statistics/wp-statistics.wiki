@@ -15,3 +15,78 @@ Replace `{quantity}` with the number of records you wish to insert. For example,
 ```sh
 bash bin/dummy.sh 100
 ```
+
+## WP Statistics CLI
+
+The `WP_Statistics\CLI\CLI` class provides command-line interface commands for interacting with the WP Statistics plugin. It allows managing visitors, online users, recording hits, and creating necessary database tables.
+
+### Commands
+
+#### `summary` (alias: `overview`)
+
+Displays a summary of site statistics.
+
+**Options:**
+
+* `--format=<format>`: Output format. Available options: `table` (default), `csv`, `json`, `count`, `yaml`.
+
+**Description:**
+Shows the number of users currently online and visitors/hits summary over various periods, excluding some predefined ranges (last week, last month, etc.).
+
+---
+
+#### `online`
+
+Displays a list of users currently online.
+
+**Options:**
+
+* `--number=<number>`: Number of users to show (default: 15).
+* `--format=<format>`: Output format. Options: `table` (default), `csv`, `json`, `count`, `yaml`.
+
+**Description:**
+Shows online users with details such as IP address, browser, session duration, referrer, last page visited, user ID, and country.
+
+---
+
+#### `visitors` (alias: `visitor`)
+
+Displays a list of recent visitors.
+
+**Options:**
+
+* `--number=<number>`: Number of visitors to show (default: 15).
+* `--format=<format>`: Output format. Options: `table` (default), `csv`, `json`, `count`, `yaml`.
+
+**Description:**
+Lists visitors including their IP address, last view, browser, referrer, operating system, user ID, and country.
+
+---
+
+#### `create_tables`
+
+Creates all WP Statistics database tables if they do not already exist.
+
+**Description:**
+Useful for setting up a fresh installation or ensuring that all required tables are present.
+
+---
+
+#### `record`
+
+Records a hit (visit) for a specific URL, user, or request.
+
+**Options:**
+
+* `--url=<url>`: URL being visited.
+* `--ip=<ip>`: Visitor IP address.
+* `--user_agent=<user_agent>`: Visitor browser user agent.
+* `--referrer=<referrer>`: Referring URL.
+* `--user_id=<user_id>`: WordPress user ID.
+* `--request_uri=<request_uri>`: Request URI.
+
+**Description:**
+Simulates a visitor hit in the statistics system. Supports overriding server variables for IP and user agent.
+
+**Errors:**
+Throws an error if the visitor matches exclusion rules.
