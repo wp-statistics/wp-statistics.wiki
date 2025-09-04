@@ -21,10 +21,11 @@ bash bin/dummy.sh 100
 The `WP_Statistics\CLI\CLI` class provides command-line interface commands for interacting with the WP Statistics plugin. It allows managing visitors, online users, recording hits, and creating necessary database tables.
 
 ### Commands
+#### Displays a summary of site statistics. (alias: `overview`)
 
-#### `wp statistics summary` (alias: `overview`)
-
-Displays a summary of site statistics.
+```
+wp statistics summary
+```
 
 **Options:**
 
@@ -33,11 +34,11 @@ Displays a summary of site statistics.
 **Description:**
 Shows the number of users currently online and visitors/hits summary over various periods, excluding some predefined ranges (last week, last month, etc.).
 
----
+#### Displays a list of users currently online.
 
-#### `wp statistics online`
-
-Displays a list of users currently online.
+```
+wp statistics online
+```
 
 **Options:**
 
@@ -47,11 +48,11 @@ Displays a list of users currently online.
 **Description:**
 Shows online users with details such as IP address, browser, session duration, referrer, last page visited, user ID, and country.
 
----
+#### Displays a list of recent visitors.
 
-#### `wp statistics visitors` (alias: `visitor`)
-
-Displays a list of recent visitors.
+```
+wp statistics visitors` (alias: `visitor`)
+```
 
 **Options:**
 
@@ -61,20 +62,20 @@ Displays a list of recent visitors.
 **Description:**
 Lists visitors including their IP address, last view, browser, referrer, operating system, user ID, and country.
 
----
+#### Creates all WP Statistics database tables if they do not already exist.
 
-#### `wp statistics create_tables`
-
-Creates all WP Statistics database tables if they do not already exist.
+```
+wp statistics create_tables
+```
 
 **Description:**
 Useful for setting up a fresh installation or ensuring that all required tables are present.
 
----
+#### Records a hit (visit) for a specific URL, user, or request.
 
-#### `wp statistics record`
-
-Records a hit (visit) for a specific URL, user, or request.
+```
+wp statistics record
+```
 
 **Options:**
 
