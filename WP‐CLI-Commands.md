@@ -21,10 +21,10 @@ bash bin/dummy.sh 100
 The `WP_Statistics\CLI\CLI` class provides command-line interface commands for interacting with the WP Statistics plugin. It allows managing visitors, online users, recording hits, and creating necessary database tables.
 
 ### Commands
-#### Displays a summary of site statistics. (alias: `overview`)
+#### Displays a summary of site statistics.
 
 ```
-wp statistics summary
+wp statistics summary (alias: overview)
 ```
 
 **Options:**
@@ -51,7 +51,7 @@ Shows online users with details such as IP address, browser, session duration, r
 #### Displays a list of recent visitors.
 
 ```
-wp statistics visitors` (alias: `visitor`)
+wp statistics visitors (alias: visitor)
 ```
 
 **Options:**
