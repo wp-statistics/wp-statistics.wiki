@@ -79,12 +79,13 @@ wp statistics record
 
 **Options:**
 
-* `--url=<url>`: URL being visited.
 * `--ip=<ip>`: Visitor IP address.
 * `--user_agent=<user_agent>`: Visitor browser user agent.
 * `--referrer=<referrer>`: Referring URL.
 * `--user_id=<user_id>`: WordPress user ID.
-* `--request_uri=<request_uri>`: Request URI.
+* `--request_uri=<request_uri>`: URL being visited.
+* `--page_type=<page_type>`: Page type (e.g., post, page, archive). Defaults to post.
+* `--page_id=<page_id>`: Page or post ID. Defaults to 1.
 
 **Description:**
 Simulates a visitor hit in the statistics system. Supports overriding server variables for IP and user agent.
