@@ -88,7 +88,7 @@ wp statistics record
 * `--page_id=<page_id>`: Page or post ID. Defaults to 1.
 
 **Description:**
-Simulates a visitor hit in the statistics system. Supports overriding server variables for IP and user agent.
+Simulates a visitor hit in the statistics system. This command overrides server variables ($_SERVER) for IP, user agent, referrer, request URI, and user ID, then records a hit using WP Statistics.
 
 **Errors:**
 Throws an error if the visitor matches exclusion rules.
