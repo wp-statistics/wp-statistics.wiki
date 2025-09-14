@@ -84,8 +84,8 @@ wp statistics record
 * `--referrer=<referrer>`: Referring URL.
 * `--user_id=<user_id>`: WordPress user ID.
 * `--request_uri=<request_uri>`: URL being visited.
-* `--page_type=<page_type>`: Page type (e.g., post, page, archive). Defaults to post.
-* `--page_id=<page_id>`: Page or post ID. Defaults to 1.
+* `--resource_type=<resource_type>`: Page type (e.g., post, page, archive). Defaults to post.
+* `--resource_id=<resource_id>`: Page or post ID. Defaults to 1.
 
 **Description:**
 Simulates a visitor hit in the statistics system. This command overrides server variables ($_SERVER) for IP, user agent, referrer, request URI, and user ID, then records a hit using WP Statistics.
