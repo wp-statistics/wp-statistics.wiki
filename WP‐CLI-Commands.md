@@ -90,5 +90,7 @@ wp statistics record
 **Description:**
 Simulates a visitor hit in the statistics system. This command overrides server variables ($_SERVER) for IP, user agent, referrer, request URI, and user ID, then records a hit using WP Statistics.
 
+Note: If the dummy data does not contain the full record, please remove the / at the beginning of the request URI. For example: use "sample-page/" instead of "/sample-page/".
+
 **Errors:**
 Throws an error if the visitor matches exclusion rules.
