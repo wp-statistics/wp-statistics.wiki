@@ -1,8 +1,8 @@
 The migration manager includes three types of migrations, each designed for a different purpose.
 
-## 1. AJAX Migrations
+## 1. Background Process Migrations
 
-AJAX Migrations are designed for large-scale data migrations that must be triggered manually by a user with the necessary permissions. These migrations typically operate on substantial data sets and are not executed automatically to avoid performance issues or unintended changes.
+Background Process Migrations are designed for large-scale data migrations that must be triggered manually by a user with the necessary permissions. These migrations typically operate on substantial data sets and are not executed automatically to avoid performance issues or unintended changes.
 
 ## 2. Schema Migrations
 
