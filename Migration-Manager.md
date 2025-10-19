@@ -55,3 +55,12 @@ class QueueMigration extends BaseMigrationOperation {
 - `completed_steps` – Array of completed job index keys.
 - `completed` – Boolean flag indicating whether all steps have finished.
 - On fresh installations, all steps are marked as complete to prevent unnecessary execution.
+
+### User approval requirement
+
+| Migration type | Requires user trigger/approval? |
+|---|---|
+| Background Process Migrations | Yes |
+| Schema Migrations | No |
+| Queue Migrations | Yes |
+
