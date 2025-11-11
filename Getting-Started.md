@@ -121,3 +121,49 @@ composer test
 - [PHPUnit Documentation](https://phpunit.de/documentation.html)
 - [Yoast PHPUnit Polyfills](https://github.com/Yoast/PHPUnit-Polyfills)
 - [Gulp Documentation](https://gulpjs.com/docs/en/getting-started/quick-start)
+
+# v15 (Under Development)
+
+### Front-End Development Environment (Legacy + React)
+
+WP Statistics v15 introduces an updated build pipeline that separates legacy (non-React) assets from the React application. The setup uses pnpm for efficient dependency management.
+
+#### Node Requirements
+- Node.js version: 20.19+ or 22.12+
+- Recommended version: 22.12+
+
+#### Install Dependencies
+```
+pnpm install
+```
+
+(You may use npm or Yarn, but pnpm is recommended.)
+
+
+### Legacy (Non-React) Asset Commands
+```
+pnpm build:legacy    # Build legacy assets
+pnpm watch:legacy    # Watch changes and rebuild legacy assets
+pnpm dev:legacy      # Development mode for legacy assets (better debugging)
+```
+
+### React Application Commands
+```
+pnpm build:react     # Build the React application
+pnpm watch:react     # Watch changes and rebuild React app
+pnpm dev:react       # Development mode for React app
+```
+
+### Linting & Formatting (React)
+```
+pnpm lint:react          # Run linter on React code
+pnpm lint:react:fix      # Auto-fix linting errors
+pnpm prettier:react       # Format React code
+pnpm prettier:react:check # Check formatting without applying changes
+```
+
+
+### Storybook for React Components
+```
+pnpm storybook   # Launch Storybook UI for component development
+```
