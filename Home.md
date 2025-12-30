@@ -39,7 +39,7 @@ This guide covers:
 - [CSS Classes for Conditional Visibility](https://github.com/wp-statistics/wp-statistics/wiki/CSS-Classes-for-Conditional-Visibility)
 
 ### Configuration
-- [Source Channels](https://github.com/wp-statistics/wp-statistics/wiki/Source%E2%80%90Channels)
+- [Source Channels Configuration](https://github.com/wp-statistics/wp-statistics/wiki/Source-Channels-Configuration)
 
 ## WP-CLI Commands
 
