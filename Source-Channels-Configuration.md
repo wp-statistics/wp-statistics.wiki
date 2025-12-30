@@ -1,5 +1,3 @@
-# Source Channels Configuration
-
 This document explains the `source-channels.json` file used by WP Statistics to classify website traffic into different marketing channels.
 
 ## Overview
