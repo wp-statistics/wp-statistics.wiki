@@ -38,6 +38,9 @@ This guide covers:
 ### Front-End Development and CSS Guide
 - [CSS Classes for Conditional Visibility](https://github.com/wp-statistics/wp-statistics/wiki/CSS-Classes-for-Conditional-Visibility)
 
+### Configuration
+- [Source Channels](https://github.com/wp-statistics/wp-statistics/wiki/Source-Channels)
+
 ## WP-CLI Commands
 
 Enhance your development workflow using WP-CLI commands tailored for WP Statistics:
